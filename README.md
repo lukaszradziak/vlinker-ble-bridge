@@ -1,17 +1,17 @@
 # vLinker BLE Bridge
 
-Natywny mostek BLE → TCP dla vLinkera MC+ i FORScan (Wine/Sikarugir) na macOS, bez zewnętrznych bibliotek.
+Native BLE-to-TCP bridge for the vLinker MC+ and FORScan (Wine/Sikarugir) on macOS, with no external dependencies.
 
-## Uruchomienie
+## Usage
 
-Wymaga narzędzi Apple Command Line Tools (`xcode-select --install`).
+Requires Apple Command Line Tools (`xcode-select --install`).
 
 ```sh
 make run
 ```
 
-Po komunikacie `READY` ustaw w FORScan tryb **WiFi**, IP `127.0.0.1`, port `35000`. Zostaw mostek włączony podczas diagnostyki.
+Once the bridge reports `READY`, configure FORScan to use **WiFi**, IP `127.0.0.1`, port `35000`. Keep the bridge running during diagnostics.
 
-`make` buduje program, `make clean` usuwa build. Wyjście: Ctrl+C.
+`make` builds the program; `make clean` removes build files. Press Ctrl+C to stop.
 
-Sprawdzone z vLinker MC+ i FORScan 2.3.73; niezweryfikowane podczas zapisu konfiguracji i aktualizacji firmware.
+Tested with vLinker MC+ and FORScan 2.3.73. Configuration writes and firmware updates have not been verified.
