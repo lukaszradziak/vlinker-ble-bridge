@@ -17,3 +17,7 @@ Once the bridge reports `READY`, configure FORScan to use **WiFi**, IP `127.0.0.
 `make` builds the program; `make clean` removes build files. Close the app or press Ctrl+C in the terminal to stop.
 
 Tested with vLinker MC+ and FORScan 2.3.73. Configuration writes and firmware updates have not been verified.
+
+## Sources
+
+https://gist.github.com/gangstead/7f4047145aee48957219cbb4c77c3489
